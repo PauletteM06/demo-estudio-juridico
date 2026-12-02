@@ -31,7 +31,6 @@ const options = {
 const observer = new IntersectionObserver(callback, options);
 
 const elements = document.querySelectorAll("[data-animation]");
-console.log(elements);
 
 elements.forEach((elemento) => {
   observer.observe(elemento);
